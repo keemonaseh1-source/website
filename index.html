@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>YO KEEMO Games</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 30px;
+      font-size: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .game {
+      background: #222;
+      padding: 20px;
+      border-radius: 15px;
+      transition: 0.2s;
+    }
+
+    .game:hover {
+      transform: scale(1.05);
+      background: #333;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #00ff88;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>YO KEEMO 🎮</h1>
+  <p>Pick a game and play</p>
+
+  <div class="grid">
+
+    <div class="game">
+      <h3>Game 1</h3>
+      <button onclick="window.open('https://example.com','_blank')">
+        Play
+      </button>
+    </div>
+
+    <div class="game">
+      <h3>Game 2</h3>
+      <button onclick="window.open('https://example.com','_blank')">
+        Play
+      </button>
+    </div>
+
+    <div class="game">
+      <h3>Game 3</h3>
+      <button onclick="window.open('https://example.com','_blank')">
+        Play
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>
